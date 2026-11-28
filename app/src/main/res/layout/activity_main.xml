@@ -20,8 +20,10 @@
             android:layout_height="0dp"
             android:layout_weight="10"
             android:backgroundTint="@android:color/holo_red_light"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
             android:text="Red"
-            android:textSize="80dp"
+            android:textSize="200px"
             app:cornerRadius="0dp" />
 
         <Button
@@ -29,8 +31,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:backgroundTint="@color/black"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
             android:text="Results"
-            android:textSize="50dp"
+            android:textSize="200px"
             app:cornerRadius="0dp" />
 
         <Button
@@ -39,8 +43,10 @@
             android:layout_height="0dp"
             android:layout_weight="10"
             android:backgroundTint="@android:color/holo_blue_light"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
             android:text="Blue"
-            android:textSize="80dp"
+            android:textSize="200px"
             app:cornerRadius="0dp" />
     </LinearLayout>
 
